@@ -1,0 +1,59 @@
+IA
+
+
+
+
+
+
+# Guide pratique GitHub Markdown
+
+Bienvenue sur ce dépôt de test. Ce fichier rassemble à la fois la **syntaxe de base** et un **texte pratique** pour visualiser immédiatement le rendu final sur GitHub.
+
+--- 
+
+## 1. Les bases du Markdown
+
+- **Titres :** `# H1`, `## H2`, `### H3` (jusqu'à `######`).
+- **Emphase :** *italique* 1, **gras** 2, ***gras et italique*** 3
+- **Listes :** `-` ou `*` pour les puces,             `1.` pour les listes numérotées            `- [ ]` / `- [x]` pour les cases à cocher.
+- 
+- **Séparateur :** `---` sur une ligne isolée.
+  
+
+---
+
+## 2. Code et coloration syntaxique
+
+**Exemple pratique (script Python) :**
+
+```python
+
+on fait ```python ou ```bash etc ```markdown
+
+
+```
+
+---
+
+## 3. Tableaux et alignement
+
+Utilisez `:` sur la ligne de séparation pour aligner les colonnes (`:---` gauche, `:---:` centré, `---:` droite).
+
+| Tâche | Statut | Priorité |
+| :--- | :---: | ---: |
+| Initialiser le dépôt | ✅ Terminé | Haute |
+
+---
+
+## 4. Fonctionnalités spécifiques GitHub (GFM)
+
+### Alertes / encadrés
+
+
+```markdown
+> [!NOTE]
+> Ce dépôt sert uniquement de bac à sable pour tester le rendu Markdown.
+```
+
+> [!NOTE]
+> Ce dépôt sert uniquement de bac à sable pour tester le rendu Markdown.
